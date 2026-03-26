@@ -1,0 +1,11 @@
+.gradient{
+    background: linear-gradient(to right, #4776E6, #8E54E9);
+}
+
+.hans{
+border-image-source: linear-gradient(90deg, #4776E6 0%, #8E54E9 100%);
+}
+.cascade{
+    background: linear-gradient(to right bottom, #F6F2FF,#F6F2FF,#F6F2FF,#F6F2FF,purple);
+    background-color: li;
+}
